@@ -4,6 +4,9 @@
 
 AI-powered development team standup automation using GitHub activity analysis and Claude AI.
 
+## [DevPost](https://devpost.com/software/devstandup-ai)
+## [Demo Link](https://youtu.be/QVXJk14NgkU)
+
 ## Why Do This?
 
 As teams scale, developers often spend valuable time on coordination rather than creation.  
