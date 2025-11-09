@@ -36,7 +36,7 @@ This project automates those repetitive tasks using AI, helping teams stay align
 - **Database**: DynamoDB
 - **AI Models**: Claude 3.5 Sonnet via Anthropic API or AWS Bedrock
 
-## Quick Start (Local Development)
+## Quick Start (For Future use, will not work currently)
 
 ### Prerequisites
 
